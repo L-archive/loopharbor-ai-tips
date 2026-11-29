@@ -1,7 +1,7 @@
 {
  "format": 2,
- "version": "2026-11-17.3",
- "publishedAt": "2026-11-17",
+ "version": "2026-11-30.1",
+ "publishedAt": "2026-11-30",
  "cards": [
   {
    "id": "bug-request",
@@ -14,8 +14,7 @@
    "why": "고쳤는데 원하던 게 아니었던 일이 줄어요.",
    "steps": [
     "고치기 전에 증상, 재현 방법, 볼 곳을 요청과 자료에서 찾아 정리한다.",
-    "무엇이 되면 끝인지 정하고 결과에 적는다. 요청에 없으면 확인할 수 있는 기준으로 정한다.",
-    "찾아도 알 수 없는 것만 한 번에 모아 묻는다."
+    "무엇이 되면 끝인지 정하고 결과에 적는다. 요청에 없으면 확인할 수 있는 기준으로 정한다."
    ],
    "source": {
     "title": "Best practices for Claude Code",
@@ -25,8 +24,10 @@
     "basis": "official",
     "note": "Anthropic 공식 문서"
    },
-   "checkedAt": "2026-11-17",
-   "addedAt": "2026-11-17"
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-17",
+   "updatedAt": "2026-11-30",
+   "change": "출처에 없는 '모르는 것만 한 번에 모아 묻기' 줄을 뺌"
   },
   {
    "id": "commit-message",
@@ -48,7 +49,7 @@
    },
    "popularity": {
     "basis": "github",
-    "note": "GitHub 별 9.3천"
+    "note": "GitHub 별 9.4천"
    },
    "checkedAt": "2026-11-17",
    "addedAt": "2026-11-17",
@@ -77,7 +78,7 @@
     "basis": "github",
     "note": "GitHub 별 2.3만"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -91,8 +92,8 @@
    "why": "실수가 내가 찾을 때까지 남지 않아요.",
    "steps": [
     "테스트, 빌드, 린트 중 프로젝트에 있는 확인을 돌린다.",
-    "돌린 명령과 결과를 결과에 적는다.",
-    "돌리지 못한 확인은 돌리지 못했다고 적는다."
+    "성공했다고 말로만 하지 않고, 돌린 명령과 그 결과를 근거로 결과에 적는다.",
+    "확인하지 못한 변경은 끝났다고 하지 않는다."
    ],
    "source": {
     "title": "Best practices for Claude Code",
@@ -102,8 +103,10 @@
     "basis": "official",
     "note": "Anthropic 공식 문서"
    },
-   "checkedAt": "2026-11-17",
-   "addedAt": "2026-11-17"
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-17",
+   "updatedAt": "2026-11-30",
+   "change": "출처에 맞춰 말 대신 근거를 보이고, 확인하지 못한 변경은 끝났다고 하지 않는 것으로 고침"
   },
   {
    "id": "code-review",
@@ -127,7 +130,7 @@
     "basis": "github",
     "note": "GitHub 별 2.3만"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17",
    "updatedAt": "2026-11-17",
    "change": "출처에 맞춰 표시는 선택 의견에만 붙이고, 이유는 도움이 될 때 덧붙이는 것으로 고침"
@@ -142,9 +145,9 @@
    "when": "PR을 만들 때",
    "why": "작업 중인 PR이 실수로 merge되지 않아요.",
    "steps": [
-    "아직 준비되지 않았으면 Draft PR로 연다. Draft인 동안에는 merge되지 않으므로, 작업 중인 코드가 실수로 합쳐질 걱정이 없다.",
-    "준비되면 Ready for review로 바꾼다. 코드 소유자가 정해진 저장소라면 이 시점에 그들에게 검토 요청이 자동으로 간다.",
-    "받은 의견을 아직 반영하는 중이면 다시 Draft로 돌려 그 사실을 알린다."
+    "아직 작업 중인 PR은 Draft 상태로 둔다. Ready for review로 바꾸기 전에는 누구도 merge할 수 없다.",
+    "준비되면 Ready for review로 바꾼다. 코드 소유자가 정해진 저장소라면 이때 그들에게 검토 요청이 간다.",
+    "받은 의견을 아직 반영하는 중이면 다시 Draft로 돌려 더 고칠 것이 있다고 알린다."
    ],
    "source": {
     "title": "GitHub Docs: Changing the stage of a pull request",
@@ -154,10 +157,10 @@
     "basis": "official",
     "note": "GitHub 공식 문서"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17",
-   "updatedAt": "2026-11-17",
-   "change": "출처 문서가 옮겨져 Draft 문서로 바꾸고, 출처에 없던 설명 줄을 빼고 Draft로 되돌리기를 더함"
+   "updatedAt": "2026-11-30",
+   "change": "출처에 맞춰 Draft는 준비 표시 전까지 누구도 merge할 수 없다는 설명으로 고침"
   },
   {
    "id": "changelog",
@@ -177,7 +180,7 @@
     "title": "Keep a Changelog 1.1.0",
     "url": "https://keepachangelog.com/en/1.1.0/"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -194,15 +197,17 @@
     "놓치면 안 되는 부분은 주석(Annotations)으로 남긴다."
    ],
    "source": {
-    "title": "Figma Help: Guide to Dev Mode",
-    "url": "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode"
+    "title": "Figma Learn: Guide to Dev Mode in Figma",
+    "url": "https://help.figma.com/hc/en-us/articles/15023124644247"
    },
    "popularity": {
     "basis": "official",
     "note": "Figma 공식 도움말"
    },
-   "checkedAt": "2026-11-17",
-   "addedAt": "2026-11-17"
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-17",
+   "updatedAt": "2026-11-30",
+   "change": "출처 문서 이름이 'Guide to Dev Mode in Figma'로 바뀌어 제목과 주소를 고침"
   },
   {
    "id": "repro-test-first",
@@ -214,8 +219,7 @@
    "when": "재현할 수 있는 버그를 고칠 때",
    "why": "고쳐졌는지를 말이 아니라 테스트 결과로 알 수 있어요.",
    "steps": [
-    "고치기 전에 증상을 재현해 실패하는 테스트를 먼저 쓴다.",
-    "테스트가 실패하는 것을 확인한 뒤 코드를 고친다.",
+    "고치기 전에 증상을 재현하는 실패 테스트를 먼저 쓰고, 그다음 코드를 고친다.",
     "고친 뒤 같은 테스트를 다시 돌려 통과하는지 보고, 돌린 명령과 결과를 결과에 적는다."
    ],
    "source": {
@@ -226,8 +230,10 @@
     "basis": "official",
     "note": "Anthropic 공식 문서"
    },
-   "checkedAt": "2026-11-17",
-   "addedAt": "2026-11-17"
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-17",
+   "updatedAt": "2026-11-30",
+   "change": "출처에 없는 '실패하는 것 먼저 확인' 단계를 빼고 두 줄로 정리함"
   },
   {
    "id": "spec-first",
@@ -252,7 +258,7 @@
     "basis": "official",
     "note": "Anthropic 공식 문서"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -278,7 +284,7 @@
     "basis": "official",
     "note": "Anthropic 공식 문서"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -305,7 +311,7 @@
     "basis": "github",
     "note": "GitHub 별 2.3만"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -332,7 +338,7 @@
     "basis": "github",
     "note": "GitHub 별 2.3만"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -347,7 +353,7 @@
    "steps": [
     "검토를 요청하기 전에 diff를 직접 읽고 의도하지 않은 변경이 섞였는지 본다.",
     "관련 빌드와 테스트가 돌았는지 확인한다.",
-    "설명에 왜 필요한 변경인지와 검토자가 먼저 볼 곳을 적고, 큰 PR이면 볼 파일 순서를 알려 준다.",
+    "설명에 왜 필요한 변경인지와 검토자가 특히 볼 곳을 적고, 파일이 많은 PR이면 가장 중요한 파일부터 알려 준다.",
     "의존성, 인증, 권한, 워크플로, 민감한 데이터를 건드린 변경이면 의존성 검토와 코드 스캔 결과를 보고, 먼저 고치거나 검토자가 봐야 할 위험을 설명에 밝힌다.",
     "닫을 이슈가 있으면 closes 같은 키워드로 연결한다."
    ],
@@ -359,8 +365,10 @@
     "basis": "official",
     "note": "GitHub 공식 문서"
    },
-   "checkedAt": "2026-11-17",
-   "addedAt": "2026-11-17"
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-17",
+   "updatedAt": "2026-11-30",
+   "change": "출처에 맞춰 큰 PR에서는 파일 순서 대신 가장 중요한 파일부터 알려 주는 것으로 고침"
   },
   {
    "id": "stacked-prs",
@@ -386,7 +394,7 @@
     "basis": "official",
     "note": "GitHub 공식 문서"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -416,7 +424,7 @@
     "basis": "official",
     "note": "W3C 공식 문서"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -445,7 +453,7 @@
     "basis": "official",
     "note": "Figma 공식 문서"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
   },
   {
@@ -473,8 +481,219 @@
     "basis": "official",
     "note": "Slack 공식 블로그"
    },
-   "checkedAt": "2026-11-17",
+   "checkedAt": "2026-11-30",
    "addedAt": "2026-11-17"
+  },
+  {
+   "id": "explore-plan-code",
+   "moment": "fix",
+   "roles": [
+    "developer"
+   ],
+   "title": "살펴보고 계획한 뒤 고치기",
+   "when": "여러 파일에 걸치거나, 방법이 확실하지 않거나, 낯선 코드를 고칠 때",
+   "why": "엉뚱한 문제를 푸는 코드를 만드는 일이 줄어요.",
+   "steps": [
+    "바로 고치지 않고, 먼저 관련 파일을 읽기만 하며 지금 구조와 흐름을 파악한다.",
+    "어떤 파일을 어떻게 바꿀지 자세한 계획을 세운다.",
+    "계획에 맞춰 고치고, 테스트를 돌려 계획대로 됐는지 확인한다.",
+    "바뀔 내용을 한 문장으로 말할 수 있는 작은 수정(오타, 로그 한 줄, 이름 바꾸기)이면 계획 없이 바로 고친다."
+   ],
+   "source": {
+    "title": "Best practices for Claude Code",
+    "url": "https://code.claude.com/docs/en/best-practices"
+   },
+   "popularity": {
+    "basis": "official",
+    "note": "Anthropic 공식 문서"
+   },
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "follow-existing-patterns",
+   "moment": "fix",
+   "roles": [
+    "developer"
+   ],
+   "title": "기존 코드 방식 따르기",
+   "when": "저장소에 이미 비슷한 기능이 있는 코드를 새로 만들 때",
+   "why": "새 코드가 프로젝트에 이미 있는 방식과 맞아서 다시 고칠 일이 줄어요.",
+   "steps": [
+    "새로 만들기 전에 저장소에서 비슷한 기능이 어떻게 만들어졌는지 찾아본다.",
+    "좋은 예가 되는 파일을 골라 그 구조와 방식을 따른다.",
+    "이미 쓰고 있는 라이브러리로 할 수 있으면 새 라이브러리를 더하지 않는다."
+   ],
+   "source": {
+    "title": "Best practices for Claude Code",
+    "url": "https://code.claude.com/docs/en/best-practices"
+   },
+   "popularity": {
+    "basis": "official",
+    "note": "Anthropic 공식 문서"
+   },
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "reset-after-two-corrections",
+   "moment": "fix",
+   "roles": [
+    "developer"
+   ],
+   "title": "두 번 바로잡아도 안 되면 새로 시작하기",
+   "when": "같은 문제를 사용자가 두 번 넘게 바로잡았는데도 결과가 맞지 않을 때",
+   "why": "실패한 시도가 쌓여 결과가 점점 엇나가는 일을 막아요.",
+   "steps": [
+    "방향이 틀어진 것을 알면 그 자리에서 멈추고 고친다.",
+    "같은 문제로 두 번 넘게 바로잡혔으면 실패한 시도 위에 계속 덧붙이지 않는다.",
+    "지금까지 알게 된 점을 담아 요청을 더 구체적으로 다시 정리하고, 처음부터 새로 시작하자고 제안한다."
+   ],
+   "source": {
+    "title": "Best practices for Claude Code",
+    "url": "https://code.claude.com/docs/en/best-practices"
+   },
+   "popularity": {
+    "basis": "official",
+    "note": "Anthropic 공식 문서"
+   },
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "read-agents-md",
+   "moment": "fix",
+   "roles": [
+    "developer"
+   ],
+   "title": "AGENTS.md부터 읽기",
+   "when": "저장소의 코드를 고치기 시작할 때",
+   "why": "그 프로젝트의 빌드, 테스트, 스타일 규칙에 맞는 결과를 받아요.",
+   "steps": [
+    "고치기 전에 저장소의 AGENTS.md를 찾아 빌드와 테스트 명령, 코드 스타일, 테스트 방법, PR 규칙을 확인한다.",
+    "하위 폴더에도 AGENTS.md가 있으면, 고치는 파일에 가장 가까운 파일의 규칙을 따른다.",
+    "AGENTS.md에 테스트나 검사 명령이 적혀 있으면 끝내기 전에 돌리고, 실패하면 고친다."
+   ],
+   "source": {
+    "title": "AGENTS.md",
+    "url": "https://agents.md/"
+   },
+   "popularity": {
+    "basis": "github",
+    "note": "GitHub 별 2.5만"
+   },
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "agent-ready-issue",
+   "moment": "hand",
+   "roles": [
+    "planner",
+    "developer"
+   ],
+   "title": "AI에게 맡길 이슈 쓰기",
+   "when": "개발 일을 이슈로 정리해 AI 에이전트에게 맡길 때",
+   "why": "AI가 짐작하지 않고 원하는 결과에 맞춰 일해요.",
+   "steps": [
+    "풀어야 할 문제나 해야 할 일을 분명하게 적는다.",
+    "단위 테스트가 필요한지처럼 끝났다고 볼 조건을 빠짐없이 적는다.",
+    "고쳐야 할 파일을 알고 있으면 함께 적는다.",
+    "이슈를 AI에게 주는 요청문으로 읽어 봐도 충분한지 확인한다.",
+    "보안, 개인정보, 인증, 장애 대응처럼 민감한 일이나 요구가 흐린 일은 AI에게 맡기지 말고 사람이 직접 맡도록 이슈에 적는다."
+   ],
+   "source": {
+    "title": "GitHub Docs: Best practices for using GitHub Copilot to work on tasks",
+    "url": "https://docs.github.com/en/copilot/tutorials/cloud-agent/get-the-best-results"
+   },
+   "popularity": {
+    "basis": "official",
+    "note": "GitHub 공식 문서"
+   },
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "bug-report",
+   "moment": "hand",
+   "roles": [
+    "all"
+   ],
+   "title": "버그 보고 쓰기",
+   "when": "다른 사람이나 팀에 버그를 알리는 글을 쓸 때",
+   "why": "받는 사람이 되묻지 않고 바로 재현하고 고칠 수 있어요.",
+   "steps": [
+    "제목은 줄임말과 전문 용어를 피하고, 무엇이 문제인지 드러나게 쓴다.",
+    "재현 단계를 구체적으로 적고, 운영체제와 버전을 넣는다.",
+    "알 수 있으면 고쳐야 할 것 같은 파일과 줄을 소스 링크와 함께 적는다.",
+    "필요하면 버그를 보여 주고 나중에 고쳐졌는지 확인할 수 있는 재현 예제나 문서를 붙인다."
+   ],
+   "source": {
+    "title": "Firefox Source Docs: Filing good bugs",
+    "url": "https://firefox-source-docs.mozilla.org/contributing/filing-good-bugs.html"
+   },
+   "popularity": {
+    "basis": "official",
+    "note": "Mozilla 공식 문서"
+   },
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "ui-text-writing",
+   "moment": "check",
+   "roles": [
+    "designer",
+    "planner"
+   ],
+   "title": "화면 문구 다듬기",
+   "when": "버튼, 오류 메시지, 빈 화면 같은 화면 문구를 쓰거나 검토할 때",
+   "why": "사용자가 설명 없이도 무엇을 해야 할지 알아요.",
+   "steps": [
+    "쉬운 말을 쓰고 필요 없는 말을 덜어 낸다. 전문 용어는 피한다.",
+    "버튼과 링크 이름은 무엇을 하는지 동작으로 쓰고, '여기를 클릭' 같은 표현은 쓰지 않는다.",
+    "자주 쓰는 용어 목록을 두고 같은 것은 늘 같은 말로 부른다.",
+    "오류 메시지는 문제 가까이에 보여 주고, 사용자를 탓하지 않으며, 고치는 방법을 알려 준다.",
+    "빈 화면에는 다음에 할 일과 그 일을 시작할 버튼이나 링크를 둔다.",
+    "입력칸에는 예시가 담긴 힌트를 넣고, '잘못된 이름' 같은 막연한 오류 대신 고칠 방법을 쓴다."
+   ],
+   "source": {
+    "title": "Apple Human Interface Guidelines: Writing",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/writing.md"
+   },
+   "popularity": {
+    "basis": "official",
+    "note": "Apple 공식 문서"
+   },
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "break-down-and-share-status",
+   "moment": "hand",
+   "roles": [
+    "planner"
+   ],
+   "title": "큰 일 나누고 진행 알리기",
+   "when": "여러 사람이 함께 하는 큰 일을 이슈로 나눠 넘기거나 진행 상황을 정리할 때",
+   "why": "누가 무엇을 맡았고 어디가 막혔는지 한눈에 보여요.",
+   "steps": [
+    "큰 이슈는 하위 이슈(sub-issue)로 작게 나눠 함께 일하고 리뷰하기 쉽게 한다.",
+    "이슈마다 담당자를 정하고, 관련된 이슈와 PR을 서로 연결한다.",
+    "어떤 이슈가 다른 이슈를 막고 있는지, 무엇에 막혀 있는지 분명히 표시한다.",
+    "진행 상황은 On track, At risk 같은 상태와 날짜를 담은 상태 업데이트로 알린다.",
+    "목표 날짜 같은 값은 한곳에서만 관리하고 다른 곳에 따로 적지 않는다."
+   ],
+   "source": {
+    "title": "GitHub Docs: Best practices for Projects",
+    "url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/best-practices-for-projects"
+   },
+   "popularity": {
+    "basis": "official",
+    "note": "GitHub 공식 문서"
+   },
+   "checkedAt": "2026-11-30",
+   "addedAt": "2026-11-30"
   }
  ]
 }
